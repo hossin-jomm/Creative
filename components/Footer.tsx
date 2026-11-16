@@ -44,11 +44,11 @@ const Footer = () => {
            {/* Logo */}
             <div className="flex items-center mb-6">
               <Image 
-                src="/logo.svg" 
-                alt="Ai Creative Logo" 
-                width={180} 
-                height={70}
-                className="w-auto h-14 object-contain filter brightness-0 invert" 
+                src="/logo-white.png"
+                alt="Creative Plus Logo"
+                width={956}
+                height={200}
+                className="w-auto h-14 object-contain" 
                 priority
               />
             </div>
@@ -155,7 +155,7 @@ const Footer = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-gray-400 text-sm">
-              © {currentYear} Ai Creative. جميع الحقوق محفوظة.
+              © {currentYear} Creative Plus. جميع الحقوق محفوظة.
             </div>
             
           </div>

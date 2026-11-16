@@ -1,5 +1,5 @@
 // بيانات التواصل في مكان واحد. أي رابط فارغ لا يظهر في الموقع.
-// لإضافة حساب: ضع الرابط الكامل، مثل 'https://facebook.com/aicreative.sy'
+// لإضافة حساب: ضع الرابط الكامل، مثل 'https://facebook.com/creativeplus.sy'
 
 // wa.me يقبل الأرقام فقط مع رمز الدولة ومن دون الصفر المحلي: 963964667678 وليس +963 0964667678
 export function normalizeWhatsAppNumber(raw: string): string {

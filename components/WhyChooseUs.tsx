@@ -73,7 +73,7 @@ const WhyChooseUs = () => {
           <h2 className="text-4xl lg:text-5xl font-display font-bold mb-6">
             لماذا تختار
             <span className="block gradient-text mt-2">
-              Ai Creative؟
+              Creative Plus؟
             </span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">

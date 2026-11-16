@@ -45,7 +45,7 @@ const AboutContent = () => {
             <h2 className="text-4xl lg:text-5xl font-display font-bold mb-6">
               من نحن؟
               <span className="block gradient-text mt-2">
-                Ai Creative
+                Creative Plus
               </span>
             </h2>
             

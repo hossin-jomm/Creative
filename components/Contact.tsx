@@ -102,7 +102,7 @@ const ContactForm = () => {
       other: 'أخرى',
     }
     const lines = [
-      'مرحباً Ai Creative،',
+      'مرحباً Creative Plus،',
       `الاسم: ${formData.name}`,
       formData.phone && `الهاتف: ${formData.phone}`,
       formData.email && `البريد: ${formData.email}`,

@@ -42,10 +42,10 @@ const HeaderContent = () => {
           {/* Logo - تم تغيير الترتيب إلى order-2 ليظهر على اليمين */}
           <Link href="/" className="flex items-center order-2">
             <Image 
-             src="/logo.svg" 
-              alt="Ai Creative Logo" 
-              width={200} 
-              height={80}
+              src={isScrolled ? '/logo.png' : '/logo-white.png'}
+              alt="Creative Plus Logo"
+              width={isScrolled ? 1072 : 956}
+              height={200}
               className="w-auto h-12 md:h-14 lg:h-16 object-contain" 
               priority
             />

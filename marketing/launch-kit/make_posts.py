@@ -43,7 +43,7 @@ page('c1-intro', 'bg-dark', '''
   .pills div { font-size:32px; font-weight:800; padding:10px 30px; border-radius:16px; background:rgba(60,197,211,.14); border:1px solid rgba(60,197,211,.45); }
 ''', '''  <div class="glow"></div><img class="mark" src="../assets/mark-white.png" alt="">
   <div class="wrap">
-    <div class="kicker">أهلاً بكم في Ai Creative</div>
+    <div class="kicker">أهلاً بكم في Creative Plus</div>
     <h1 class="title">نُكبّر مشروعك<br><span class="hl">ونكبر معك</span></h1>
     <p class="lead">وكالة تسويق رقمي في حلب، نحوّل إعلانك إلى رسائل وطلبات حقيقية، لا مجرد إعجابات.</p>
     <div class="pills"><div>إعلانات ممولة</div><div>إدارة محتوى</div><div>تدريب</div></div>

@@ -1,4 +1,4 @@
-# Ai Creative - موقع وكالة التسويق والسوشال ميديا
+# Creative Plus - موقع وكالة التسويق والسوشال ميديا
 
 موقع متكامل لوكالة تسويق وإدارة سوشال ميديا باستخدام Next.js و React و Tailwind CSS.
 
@@ -195,4 +195,4 @@ npm start
 
 ---
 
-**تم تطويره بواسطة Ai Creative Team** 🚀
+**تم تطويره بواسطة Creative Plus Team** 🚀

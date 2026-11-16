@@ -65,7 +65,7 @@ jest.mock('next/image', () => ({
 // Mock environment variables
 process.env = {
   ...process.env,
-  NEXT_PUBLIC_APP_NAME: 'Ai Creative',
+  NEXT_PUBLIC_APP_NAME: 'Creative Plus',
   NEXT_PUBLIC_APP_URL: 'http://localhost:3000',
   NEXT_PUBLIC_WHATSAPP_NUMBER: '+963000000000',
   NEXT_PUBLIC_WHATSAPP_MESSAGE: 'مرحباً، أريد الاستفسار عن خدماتكم',

@@ -16,15 +16,15 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: 'Ai Creative - وكالة تسويق رقمي في حلب',
+  title: 'Creative Plus - وكالة تسويق رقمي في حلب',
   description: 'إعلانات فيسبوك وإنستغرام، إدارة السوشال ميديا، وتدريب على الإعلانات المدفوعة في حلب. تقرير أسبوعي بالنتائج وتواصل مباشر عبر واتساب.',
   keywords: 'تسويق رقمي حلب, إعلانات فيسبوك, إعلانات إنستغرام, سوشال ميديا, ميديا باير, تدريب إعلانات, سوريا',
   openGraph: {
     type: 'website',
     locale: 'ar_SY',
     url: SITE_URL,
-    siteName: 'Ai Creative',
-    title: 'Ai Creative - وكالة تسويق رقمي في حلب',
+    siteName: 'Creative Plus',
+    title: 'Creative Plus - وكالة تسويق رقمي في حلب',
     description: 'إعلانات فيسبوك وإنستغرام، إدارة السوشال ميديا، وتدريب على الإعلانات المدفوعة.',
   },
   twitter: { card: 'summary_large_image' },

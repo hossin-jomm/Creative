@@ -75,7 +75,7 @@ const WhatsAppFloatContent = () => {
               <i className="fab fa-whatsapp text-lg"></i>
             </div>
             <div>
-              <h4 className="font-semibold">Ai Creative</h4>
+              <h4 className="font-semibold">Creative Plus</h4>
               <p className="text-sm opacity-90">متاح الآن</p>
             </div>
           </div>
