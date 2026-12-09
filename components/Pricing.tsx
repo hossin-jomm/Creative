@@ -4,7 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { Check, Megaphone, Palette, Rocket } from 'lucide-react'
 import ErrorBoundary from './ErrorBoundary'
 import SectionDivider from './SectionDivider'
-import { whatsappLink } from '@/lib/siteConfig'
+import { freeAnalysisLink } from './FreeAnalysisButton'
 
 const PricingContent = () => {
   // استخدام hook لمعرفة ما إذا كان المستخدم يفضل تقليل الحركة
@@ -25,7 +25,7 @@ const PricingContent = () => {
         'ميزانية الإعلان منفصلة وتُدفع للمنصة مباشرة'
       ],
       price: 200,
-      message: 'مرحباً! أرغب في الاستفسار عن باقة الإعلانات بسعر 200$',
+      message: 'الباقة التي تهمني: باقة الإعلانات',
       popular: true,
       color: 'from-secondary-600 to-secondary-700'
     },
@@ -40,7 +40,7 @@ const PricingContent = () => {
         'فيديو طويل واحد'
       ],
       price: 350,
-      message: 'مرحباً! أرغب في الاستفسار عن باقة المحتوى بسعر 350$',
+      message: 'الباقة التي تهمني: باقة المحتوى',
       popular: false,
       color: 'from-slate-800 to-slate-700'
     },
@@ -57,16 +57,15 @@ const PricingContent = () => {
         'ميزانية الإعلان منفصلة وتُدفع للمنصة مباشرة'
       ],
       price: 420,
-      message: 'مرحباً! أرغب في الاستفسار عن الباقة الشاملة بسعر 420$',
+      message: 'الباقة التي تهمني: الباقة الشاملة',
       popular: false,
       color: 'from-slate-800 to-slate-700'
     }
   ]
 
-  // دالة لفتح واتساب مع رسالة محددة
-  const handleWhatsAppClick = (message: string) => {
-    // استخدام رقم الواتساب من متغيرات البيئة أو استخدام رقم افتراضي
-    window.open(whatsappLink(message), '_blank', 'noopener,noreferrer')
+  // كل الأزرار تقود للهدف الوحيد للصفحة: التحليل المجاني، مع ذكر الباقة التي تهم العميل
+  const handleWhatsAppClick = (extra: string) => {
+    window.open(freeAnalysisLink(extra), '_blank', 'noopener,noreferrer')
   }
 
   return (
@@ -83,7 +82,7 @@ const PricingContent = () => {
         <div className="text-center mb-16">
           <motion.h2 
             className="text-3xl md:text-5xl font-display font-bold mb-6 text-gray-900"
-            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '0px 0px 120px 0px' }}
             transition={{ duration: 0.4 }}
@@ -92,7 +91,7 @@ const PricingContent = () => {
           </motion.h2>
           <motion.p 
             className="text-gray-600 max-w-3xl mx-auto text-lg"
-            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: '0px 0px 120px 0px' }}
             transition={{ duration: 0.4, delay: 0.1 }}
@@ -107,7 +106,7 @@ const PricingContent = () => {
             <motion.div
               key={index}
               className={`relative rounded-2xl overflow-hidden backdrop-blur-sm bg-white/90 shadow-xl border border-gray-200 transition-all duration-300 flex flex-col h-full ${pkg.popular ? 'md:-translate-y-4 z-10 shadow-2xl ring-2 ring-secondary-500' : ''}`}
-              initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '0px 0px 120px 0px' }}
               transition={{ duration: 0.4, delay: index * 0.1 }}
@@ -153,12 +152,17 @@ const PricingContent = () => {
                   onClick={() => handleWhatsAppClick(pkg.message)}
                   className={`w-full py-3 px-6 rounded-lg bg-gradient-to-r ${pkg.popular ? 'from-secondary-600 to-secondary-700' : 'from-slate-800 to-slate-700'} text-white font-medium transition-all duration-300 transform hover:brightness-110 focus:outline-none focus-visible:ring-4 focus-visible:ring-secondary-300 focus:ring-opacity-50 shadow-lg hover:shadow-xl text-base md:text-lg font-semibold`}
                 >
-                  اسأل عن هذه الباقة عبر واتساب
+                  ابدأ بتحليل مجاني لصفحتك
                 </button>
               </div>
             </motion.div>
           ))}
         </div>
+
+        {/* التزاماتنا: من المنشور 6 المعتمد */}
+        <p className="mt-12 text-center text-gray-700 text-base md:text-lg font-medium">
+          تقرير أسبوعي · تعديلان مجانيان لكل تصميم · إلغاء بإشعار 15 يوماً · سرية كاملة لبياناتك
+        </p>
       </div>
     </section>
   )

@@ -10,16 +10,15 @@ const Footer = () => {
 
   const footerLinks = {
     company: [
-      { name: 'من نحن', href: '#about' },
-      { name: 'خدماتنا', href: '#services' },
-      { name: 'أعمالنا', href: '#portfolio' },
-      { name: 'تواصل معنا', href: '#contact' }
+      { name: 'التحليل المجاني', href: '/#free-analysis' },
+      { name: 'أسئلة شائعة', href: '/#faq' },
+      { name: 'الأسعار', href: '/#pricing' },
+      { name: 'تواصل معنا', href: '/#contact' }
     ],
     services: [
-      { name: 'الحملات الإعلانية', href: '#services' },
-      { name: 'إدارة السوشال ميديا', href: '#services' },
-      { name: 'التدريب الاحترافي', href: '#services' },
-      { name: 'الهوية البصرية', href: '#services' }
+      { name: 'إدارة الإعلانات الممولة', href: '/#pricing' },
+      { name: 'إدارة المحتوى', href: '/#pricing' },
+      { name: 'التدريب على الإعلانات', href: '/training' }
     ]
   }
 
@@ -53,8 +52,7 @@ const Footer = () => {
               />
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
-              وكالة تسويق رقمي متخصصة في إنشاء حملات تسويقية مبتكرة 
-              باستخدام أحدث تقنيات الذكاء الاصطناعي.
+              وكالة تسويق رقمي في حلب، نساعد المشاريع الصغيرة على جذب زبائن جدد من فيسبوك وإنستغرام.
             </p>
             
             {/* Social Links */}
@@ -82,7 +80,7 @@ const Footer = () => {
             transition={{ duration: prefersReducedMotion ? 0 : 0.6, delay: prefersReducedMotion ? 0 : 0.1 }}
             viewport={{ once: true, margin: '0px 0px 120px 0px' }}
           >
-            <h3 className="text-lg font-display font-bold mb-6">الشركة</h3>
+            <h3 className="text-lg font-display font-bold mb-6">روابط</h3>
             <ul className="space-y-3">
               {footerLinks.company.map((link, index) => (
                 <li key={index}>

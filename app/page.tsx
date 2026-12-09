@@ -1,24 +1,22 @@
-'use client'
-
 import Hero from '@/components/Hero'
-import About from '@/components/About'
-import Services from '@/components/Services'
-import WhyChooseUs from '@/components/WhyChooseUs'
-import Portfolio from '@/components/Portfolio'
+import Mistakes from '@/components/Mistakes'
+import FreeAnalysis from '@/components/FreeAnalysis'
+import FAQ from '@/components/FAQ'
 import Pricing from '@/components/Pricing'
-import Contact from '@/components/Contact'
+import FinalCTA from '@/components/FinalCTA'
 import Footer from '@/components/Footer'
 
+// الصفحة قمع واحد ينتهي بطلب التحليل المجاني عبر واتساب:
+// الوعد ← المشكلة ← الحل ← (الدليل: ينتظر صورة واسم صاحب الوكالة) ← الأسئلة ← الأسعار ← الدعوة الأخيرة
 export default function Home() {
   return (
     <>
       <Hero />
-      <About />
-      <Services />
-      <WhyChooseUs />
-      <Portfolio />
+      <Mistakes />
+      <FreeAnalysis />
+      <FAQ />
       <Pricing />
-      <Contact />
+      <FinalCTA />
       <Footer />
     </>
   )

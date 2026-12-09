@@ -4,7 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion'
 import { ChevronDown } from 'lucide-react'
 import ErrorBoundary from './ErrorBoundary'
 import SectionDivider from './SectionDivider'
-import { whatsappLink } from '@/lib/siteConfig'
+import FreeAnalysisButton from './FreeAnalysisButton'
 
 const HeroContent = () => {
   // استخدام hook لمعرفة ما إذا كان المستخدم يفضل تقليل الحركة
@@ -24,7 +24,7 @@ const HeroContent = () => {
       {/* Content */}
       <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto flex flex-col justify-center items-center min-h-[80vh] space-y-10 md:space-y-16">
         <motion.div
-          initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
           className="w-full md:w-4/5 lg:w-3/4 mx-auto"
@@ -38,7 +38,7 @@ const HeroContent = () => {
           
           <motion.p
             className="text-base sm:text-lg md:text-xl text-white/90 mb-10 max-w-2xl mx-auto leading-relaxed"
-            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: 0.2 }}
           >
@@ -48,34 +48,18 @@ const HeroContent = () => {
           
           <motion.div
             className="flex flex-col sm:flex-row gap-6 justify-center items-center"
-            initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, delay: 0.4 }}
           >
-            <a
-              href={whatsappLink('السلام عليكم، أريد تحليلاً مجانياً لصفحتي.\nنوع مشروعي: ')}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-primary text-base md:text-lg px-8 py-4 rounded-xl shadow-lg cursor-pointer"
-            >
-              <i className="fab fa-whatsapp text-xl" aria-hidden="true"></i>
-              <span>اطلب تحليلاً مجانياً لصفحتك</span>
-            </a>
-            
-            <a
-              href="#portfolio"
-              className="btn-secondary text-base md:text-lg px-8 py-4 bg-white/10 !border-white/40 !text-white hover:!bg-white hover:!text-gray-900 rounded-xl"
-            >
-              <span>شاهد نماذج من أعمالنا</span>
-              <i className="fas fa-eye" aria-hidden="true"></i>
-            </a>
+            <FreeAnalysisButton />
           </motion.div>
         </motion.div>
         
         {/* Stats */}
         <motion.div
           className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mt-20 pt-16 border-t border-white/20 max-w-[90%] mx-auto"
-          initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4, delay: 0.6 }}
         >

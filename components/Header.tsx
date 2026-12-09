@@ -5,6 +5,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { motion, useReducedMotion } from 'framer-motion'
 import ErrorBoundary from './ErrorBoundary'
+import FreeAnalysisButton from './FreeAnalysisButton'
 
 const HeaderContent = () => {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -20,12 +21,11 @@ const HeaderContent = () => {
   }, [])
 
   const navItems = [
-    { name: 'الرئيسية', href: '#home' },
-    { name: 'من نحن', href: '#about' },
-    { name: 'خدماتنا', href: '#services' },
-    { name: 'أعمالنا', href: '#portfolio' },
-    { name: 'الأسعار', href: '#pricing' },
-    { name: 'تواصل معنا', href: '#contact' },
+    { name: 'الرئيسية', href: '/#home' },
+    { name: 'التحليل المجاني', href: '/#free-analysis' },
+    { name: 'أسئلة شائعة', href: '/#faq' },
+    { name: 'الأسعار', href: '/#pricing' },
+    { name: 'التدريب', href: '/training' },
   ]
 
   return (
@@ -46,7 +46,7 @@ const HeaderContent = () => {
               alt="Creative Plus Logo"
               width={isScrolled ? 1072 : 956}
               height={200}
-              className="w-auto h-12 md:h-14 lg:h-16 object-contain" 
+              className="w-auto h-9 md:h-10 object-contain" 
               priority
             />
           </Link>
@@ -112,12 +112,7 @@ const HeaderContent = () => {
               </a>
             ))}
             <div className="mt-4 px-4 py-2 border-t border-gray-100 w-full">
-              <button
-                className="w-full py-3 px-6 bg-gradient-to-r from-primary-600 to-secondary-600 text-white rounded-xl hover:opacity-90 transition-opacity text-base"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                تواصل معنا
-              </button>
+              <FreeAnalysisButton className="w-full !text-base" />
             </div>
           </div>
           </motion.nav>
